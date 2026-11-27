@@ -55,22 +55,6 @@
 
 ### `02 // PRODUCTION ECOSYSTEMS`
 
-#### BOOM Music: Reels & Photos
-`Flagship Social & Streaming Platform`
-
-Cross-platform short-video and audio streaming ecosystem for Android and iOS. Engineered with a high-throughput decoupled API, custom recommendation feed engine, global edge media delivery, and automated real-time content moderation.
-
-<p>
-  <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=38BDF8" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Mobile_Architecture-0F172A?style=flat-square&logo=android&logoColor=38BDF8" alt="Mobile Architecture" />
-  <img src="https://img.shields.io/badge/AI_Moderation-0F172A?style=flat-square&logo=onnx&logoColor=38BDF8" alt="AI Moderation" />
-  <img src="https://img.shields.io/badge/Edge_CDN-0F172A?style=flat-square&logo=cloudflare&logoColor=38BDF8" alt="Edge CDN" />
-</p>
-
-<br/>
-
-### `02 // PRODUCTION ECOSYSTEMS`
-
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -123,6 +107,7 @@ Cross-platform short-video and audio streaming ecosystem for Android and iOS. En
 </table>
 
 <br/>
+
 ### `03 // CORE STACK & INFRASTRUCTURE`
 
 <table>
