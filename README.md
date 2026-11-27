@@ -110,25 +110,12 @@
 
 ### `03 // CORE STACK & INFRASTRUCTURE`
 
-<table>
+<table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <strong>Languages</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=java,kotlin,dart,php,python,js,ts,cpp,c&theme=dark&perline=5" alt="Languages" />
-    </td>
-    <td width="50%" valign="top">
-      <strong>Mobile & Frontend</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=flutter,androidstudio,react,vite,tailwind,html,css&theme=dark&perline=5" alt="Mobile and Frontend" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Backend & Data</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=laravel,fastapi,nodejs,mysql,sqlite,firebase&theme=dark&perline=5" alt="Backend and Data" />
-    </td>
-    <td width="50%" valign="top">
-      <strong>DevOps & Design</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=linux,nginx,cloudflare,git,github,vscode,figma,ps&theme=dark&perline=5" alt="DevOps and Design" />
+    <td align="center">
+      <br/>
+      <img src="https://skillicons.dev/icons?i=java,kotlin,dart,php,python,js,ts,cpp,c,flutter,androidstudio,react,vite,tailwind,html,css,laravel,fastapi,nodejs,mysql,sqlite,firebase,linux,nginx,cloudflare,git,github,vscode,figma,ps&theme=dark&perline=15" alt="Tech Stack" />
+      <br/><br/>
     </td>
   </tr>
 </table>
