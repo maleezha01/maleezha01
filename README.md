@@ -112,10 +112,27 @@
 
 <table width="100%">
   <tr>
-    <td align="center">
-      <br/>
-      <img src="https://skillicons.dev/icons?i=java,kotlin,dart,php,python,js,ts,cpp,c,flutter,androidstudio,react,vite,tailwind,html,css,laravel,fastapi,nodejs,mysql,sqlite,firebase,linux,nginx,cloudflare,git,github,vscode,figma,ps&theme=dark&perline=15" alt="Tech Stack" />
-      <br/><br/>
+    <td width="24%"><strong>Languages</strong></td>
+    <td width="76%">
+      <img src="https://skillicons.dev/icons?i=java,kotlin,dart,php,python,js,ts,cpp,c&theme=dark" alt="Languages" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Mobile & Frontend</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=flutter,androidstudio,react,vite,tailwind,html,css&theme=dark" alt="Mobile and Frontend" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Backend & Data</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=laravel,fastapi,nodejs,mysql,sqlite,firebase&theme=dark" alt="Backend and Data" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>DevOps & Design</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=linux,nginx,cloudflare,git,github,vscode,figma,ps&theme=dark" alt="DevOps and Design" />
     </td>
   </tr>
 </table>
