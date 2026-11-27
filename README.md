@@ -55,58 +55,59 @@
 
 ### `02 // PRODUCTION ECOSYSTEMS`
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>BOOM Music: Reels & Photos</h4>
-      <p><code>Flagship Social & Streaming Platform</code></p>
-      <p>Cross-platform short-video and audio streaming app for Android and iOS. Engineered with a decoupled Laravel API, custom v2 recommendation feed engine, Cloudflare R2 edge media storage, and a standalone FastAPI/ONNX NSFW moderation service.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=38BDF8" alt="Flutter" />
-        <img src="https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel&logoColor=38BDF8" alt="Laravel" />
-        <img src="https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=38BDF8" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Cloudflare_R2-0F172A?style=flat-square&logo=cloudflare&logoColor=38BDF8" alt="Cloudflare R2" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>Cap Template & Cap Template Pro</h4>
-      <p><code>1,000,000+ Installs · Video Discovery Suite</code></p>
-      <p>Dual-architecture mobile suite featuring a native Java Android app and a cross-platform Flutter app for Android and iOS. Synchronized via a unified PHP and MySQL backend with automated Python scraping pipelines.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=38BDF8" alt="Java" />
-        <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=38BDF8" alt="Flutter" />
-        <img src="https://img.shields.io/badge/PHP-0F172A?style=flat-square&logo=php&logoColor=38BDF8" alt="PHP" />
-        <img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>Divoro Travels Platform</h4>
-      <p><code>Enterprise Travel & AI Copilot System</code></p>
-      <p>End-to-end travel agency management system, automated tour itinerary builder, and dynamic hotel tariff engine integrated with a custom Node.js Model Context Protocol (MCP) AI assistant.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=38BDF8" alt="React" />
-        <img src="https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel&logoColor=38BDF8" alt="Laravel" />
-        <img src="https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=38BDF8" alt="Node.js" />
-        <img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>Mediagedara POS & Web Platform</h4>
-      <p><code>Cloud Point-of-Sale & Ticketing Suite</code></p>
-      <p>Web-based Point-of-Sale, inventory, and service job-ticketing platform deployed alongside a high-speed content portal, built for real-time retail operations and automated billing workflows.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel&logoColor=38BDF8" alt="Laravel" />
-        <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=38BDF8" alt="React" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
-        <img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL" />
-      </p>
-    </td>
-  </tr>
-</table>
+#### BOOM Music: Reels & Photos
+`Flagship Social & Streaming Platform`
+
+Cross-platform short-video and audio streaming ecosystem for Android and iOS. Engineered with a high-throughput decoupled API, custom recommendation feed engine, global edge media delivery, and automated real-time content moderation.
+
+<p>
+  <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=38BDF8" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Mobile_Architecture-0F172A?style=flat-square&logo=android&logoColor=38BDF8" alt="Mobile Architecture" />
+  <img src="https://img.shields.io/badge/AI_Moderation-0F172A?style=flat-square&logo=onnx&logoColor=38BDF8" alt="AI Moderation" />
+  <img src="https://img.shields.io/badge/Edge_CDN-0F172A?style=flat-square&logo=cloudflare&logoColor=38BDF8" alt="Edge CDN" />
+</p>
 
 <br/>
+
+#### Cap Template & Cap Template Pro
+`1,000,000+ Installs · Video Discovery Suite`
+
+Dual-architecture mobile suite featuring a native Android application and a cross-platform iOS/Android edition. Synchronized via a centralized cloud backend with automated media indexing and real-time content delivery.
+
+<p>
+  <img src="https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=38BDF8" alt="Java" />
+  <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=38BDF8" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Cloud_API-0F172A?style=flat-square&logo=icloud&logoColor=38BDF8" alt="Cloud API" />
+  <img src="https://img.shields.io/badge/SQL_Data-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="SQL Data" />
+</p>
+
+<br/>
+
+#### Divoro Travels Platform
+`Enterprise Travel & AI Copilot System`
+
+End-to-end travel agency management platform, automated tour itinerary builder, and dynamic tariff engine integrated with a custom Model Context Protocol (MCP) AI assistant.
+
+<p>
+  <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=38BDF8" alt="React" />
+  <img src="https://img.shields.io/badge/REST_API-0F172A?style=flat-square&logo=fastapi&logoColor=38BDF8" alt="REST API" />
+  <img src="https://img.shields.io/badge/MCP_AI-0F172A?style=flat-square&logo=nodedotjs&logoColor=38BDF8" alt="MCP AI" />
+  <img src="https://img.shields.io/badge/Relational_DB-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="Relational DB" />
+</p>
+
+<br/>
+
+#### Mediagedara POS & Web Platform
+`Cloud Point-of-Sale & Ticketing Suite`
+
+Cloud-based Point-of-Sale, inventory, and service job-ticketing platform deployed alongside a high-speed digital portal, built for real-time retail operations and automated billing workflows.
+
+<p>
+  <img src="https://img.shields.io/badge/Full_Stack_Web-0F172A?style=flat-square&logo=react&logoColor=38BDF8" alt="Full Stack Web" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/POS_Engine-0F172A?style=flat-square&logo=stripe&logoColor=38BDF8" alt="POS Engine" />
+  <img src="https://img.shields.io/badge/Cloud_DB-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="Cloud DB" />
+</p>
 
 ### `03 // CORE STACK & INFRASTRUCTURE`
 
