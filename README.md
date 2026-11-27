@@ -112,32 +112,51 @@
 
 <table>
   <tr>
-    <td width="22%"><strong>Languages</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=java,kotlin,dart,php,python,js,ts,cpp,c&theme=dark" alt="Languages" />
+    <td width="50%" valign="top">
+      <strong>Languages</strong><br/><br/>
+      <img src="https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=38BDF8" alt="Java" />
+      <img src="https://img.shields.io/badge/Kotlin-0F172A?style=flat-square&logo=kotlin&logoColor=38BDF8" alt="Kotlin" />
+      <img src="https://img.shields.io/badge/Dart-0F172A?style=flat-square&logo=dart&logoColor=38BDF8" alt="Dart" />
+      <img src="https://img.shields.io/badge/PHP-0F172A?style=flat-square&logo=php&logoColor=38BDF8" alt="PHP" />
+      <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=38BDF8" alt="Python" />
+      <img src="https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=38BDF8" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=38BDF8" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/C%2B%2B-0F172A?style=flat-square&logo=cplusplus&logoColor=38BDF8" alt="C++" />
+      <img src="https://img.shields.io/badge/C-0F172A?style=flat-square&logo=c&logoColor=38BDF8" alt="C" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>Mobile & Frontend</strong><br/><br/>
+      <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=38BDF8" alt="Flutter" />
+      <img src="https://img.shields.io/badge/Android_SDK-0F172A?style=flat-square&logo=android&logoColor=38BDF8" alt="Android SDK" />
+      <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=38BDF8" alt="React" />
+      <img src="https://img.shields.io/badge/Vite-0F172A?style=flat-square&logo=vite&logoColor=38BDF8" alt="Vite" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/HTML5-0F172A?style=flat-square&logo=html5&logoColor=38BDF8" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-0F172A?style=flat-square&logo=css3&logoColor=38BDF8" alt="CSS3" />
     </td>
   </tr>
   <tr>
-    <td><strong>Mobile & Frontend</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=flutter,androidstudio,react,vite,tailwind,html,css&theme=dark" alt="Mobile and Frontend" />
+    <td width="50%" valign="top">
+      <strong>Backend & Data</strong><br/><br/>
+      <img src="https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel&logoColor=38BDF8" alt="Laravel" />
+      <img src="https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=38BDF8" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=38BDF8" alt="Node.js" />
+      <img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL" />
+      <img src="https://img.shields.io/badge/SQLite-0F172A?style=flat-square&logo=sqlite&logoColor=38BDF8" alt="SQLite" />
+      <img src="https://img.shields.io/badge/Firebase-0F172A?style=flat-square&logo=firebase&logoColor=38BDF8" alt="Firebase" />
     </td>
-  </tr>
-  <tr>
-    <td><strong>Backend & Data</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=laravel,fastapi,nodejs,mysql,sqlite,firebase&theme=dark" alt="Backend and Data" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>DevOps & Design</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=linux,nginx,cloudflare,git,github,vscode,figma,ps&theme=dark" alt="DevOps and Design" />
+    <td width="50%" valign="top">
+      <strong>DevOps & Design</strong><br/><br/>
+      <img src="https://img.shields.io/badge/Linux_VPS-0F172A?style=flat-square&logo=linux&logoColor=38BDF8" alt="Linux VPS" />
+      <img src="https://img.shields.io/badge/Nginx-0F172A?style=flat-square&logo=nginx&logoColor=38BDF8" alt="Nginx" />
+      <img src="https://img.shields.io/badge/Cloudflare-0F172A?style=flat-square&logo=cloudflare&logoColor=38BDF8" alt="Cloudflare" />
+      <img src="https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=38BDF8" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub-0F172A?style=flat-square&logo=github&logoColor=38BDF8" alt="GitHub" />
+      <img src="https://img.shields.io/badge/Figma-0F172A?style=flat-square&logo=figma&logoColor=38BDF8" alt="Figma" />
+      <img src="https://img.shields.io/badge/Photoshop-0F172A?style=flat-square&logo=adobephotoshop&logoColor=38BDF8" alt="Photoshop" />
     </td>
   </tr>
 </table>
-
-<br/>
 
 ---
 
