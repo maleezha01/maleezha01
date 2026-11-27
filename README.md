@@ -1,140 +1,105 @@
 ## Hi there 👋
 
+
 <div align="center">
 
 <h1>Dinidu Maleesha</h1>
-
-<h3>Full Stack Developer</h3>
-
-<p>Android &nbsp;|&nbsp; Flutter &nbsp;|&nbsp; Laravel &nbsp;|&nbsp; AI Integration</p>
-
-<p>Kurunegala, Sri Lanka</p>
+<p><strong>Full Stack & Mobile Software Engineer</strong></p>
+<p>Lead Software Engineer at <a href="https://cyvexit.com">Cyvexit</a> &nbsp;|&nbsp; Founder at BOOM Studio</p>
+<p>Sri Lanka</p>
 
 <p>
-<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:maleezha1975@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="YOUR_PLAY_CONSOLE_DEVELOPER_URL"><img src="https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play" /></a>
-<a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-1f2a37?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://dinidu.me"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" /></a>
+  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=flat-square&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+  <a href="YOUR_PLAY_CONSOLE_DEVELOPER_URL"><img src="https://img.shields.io/badge/Google_Play-0F172A?style=flat-square&logo=googleplay&logoColor=38BDF8" alt="Google Play" /></a>
+  <a href="mailto:maleezha1975@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=flat-square&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
 </p>
 
 </div>
 
 ---
 
-## About
+### Overview
 
-I'm a full stack developer from Kurunegala, Sri Lanka. I build native and cross-platform mobile apps and full-stack web platforms, turning ideas into scalable products with clean, efficient code, including integrating custom AI models into mobile apps.
+Full Stack and Mobile Software Engineer specializing in scalable cross-platform mobile applications, decoupled REST API architectures, and production AI integrations. Focused on clean system design, high-performance backends, and end-to-end product delivery.
 
-| | |
-|---|---|
-| **Role** | Full Stack Developer |
-| **Focus** | Android (Java, Kotlin), Flutter, Laravel, REST APIs |
-| **Impact** | Multiple apps published on Google Play, 500,000+ downloads with the Cap Template series |
-| **Current project** | Boom Music, a TikTok-style short video platform |
-| **Experience** | Software Developer Intern, EPICX Lanka Holdings (Aug 2025 – Apr 2026) |
-| **Education** | Higher Diploma in Computing and Software Engineering, ICBT Campus |
-| **Learning** | React Native, Node.js, MongoDB |
+- **Current Role:** Director & Lead Software Engineer at **Cyvexit**
+- **Mobile Publishing:** Founder at **BOOM Studio** (1,000,000+ downloads on Google Play)
+- **Education:** BSc (Hons) in Information Technology (Undergraduate) & Higher Diploma in Computing and Software Engineering, ICBT Campus
+- **Core Architecture:** Flutter / Android (Java, Kotlin) + Laravel / FastAPI + MySQL / Cloudflare R2
 
 ---
 
-## Featured Projects
-
-### Boom Music
-**Short video social platform** · 2023 – Present
-
-A TikTok-style app for Android and iOS. Laravel and MySQL backend on a secure VPS, FCM push notifications, secure authentication and profile management, and AI-powered NSFW detection for platform safety.
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-
-### Cap Template Series
-**500,000+ total downloads** · 2022 – Present
-
-A native Android app and a Flutter version for Android and iOS, both powered by one shared PHP and MySQL backend for synchronized content management.
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-[![Cap Template](https://img.shields.io/badge/Cap_Template-Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white)](YOUR_CAP_TEMPLATE_PLAYSTORE_URL)
-[![Cap Template Pro](https://img.shields.io/badge/Cap_Template_Pro-Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white)](YOUR_CAP_TEMPLATE_PRO_PLAYSTORE_URL)
-
-### Lex Ceylon
-**AI-powered legal assistant** · Final Project, 2025
-
-A legal chatbot app for Android supporting Sinhala and English, using a trained AI model for multilingual legal Q&A, with Firebase Authentication for secure login.
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase_Auth-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-[![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/dinidumaleezha/Lex-Ceylon)
-
-### Sinhala Unicode Converter
-**Android utility app** · 2022 – Present
-
-Converts Sinhala Unicode text to legacy ISI format and back, with fast conversion, easy copy and FCM notifications.
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![FCM](https://img.shields.io/badge/FCM-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-[![Google Play](https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white)](YOUR_SINHALA_CONVERTER_PLAYSTORE_URL)
-
----
-
-## Tech Stack
+### Selected Projects
 
 <table>
   <tr>
-    <td><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=java,kotlin,dart,php,cpp,c,cs,js,ts&theme=dark" alt="Languages" /></td>
+    <td width="50%" valign="top">
+      <h4>BOOM Music: Reels & Photos</h4>
+      <p>Cross-platform short-video and music streaming ecosystem for Android and iOS. Powered by a decoupled Laravel API, custom recommendation engine, Cloudflare R2 media delivery, and a dedicated FastAPI/ONNX NSFW moderation service.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Flutter-1E293B?style=flat-square&logo=flutter&logoColor=38BDF8" alt="Flutter" />
+        <img src="https://img.shields.io/badge/Laravel-1E293B?style=flat-square&logo=laravel&logoColor=38BDF8" alt="Laravel" />
+        <img src="https://img.shields.io/badge/FastAPI-1E293B?style=flat-square&logo=fastapi&logoColor=38BDF8" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Cloudflare_R2-1E293B?style=flat-square&logo=cloudflare&logoColor=38BDF8" alt="Cloudflare" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Cap Template & Cap Template Pro</h4>
+      <p>High-traffic video template discovery suite for Android and iOS exceeding 1,000,000+ total installs. Built with native Java and Flutter frontends synchronized via a unified PHP and MySQL backend with automated scraping pipelines.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Java-1E293B?style=flat-square&logo=openjdk&logoColor=38BDF8" alt="Java" />
+        <img src="https://img.shields.io/badge/Flutter-1E293B?style=flat-square&logo=flutter&logoColor=38BDF8" alt="Flutter" />
+        <img src="https://img.shields.io/badge/PHP-1E293B?style=flat-square&logo=php&logoColor=38BDF8" alt="PHP" />
+        <img src="https://img.shields.io/badge/MySQL-1E293B?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL" />
+      </p>
+    </td>
   </tr>
   <tr>
-    <td><b>Mobile</b></td>
-    <td><img src="https://skillicons.dev/icons?i=androidstudio,flutter,firebase&theme=dark" alt="Mobile" /></td>
-  </tr>
-  <tr>
-    <td><b>Web</b></td>
-    <td><img src="https://skillicons.dev/icons?i=html,css,react,laravel&theme=dark" alt="Web" /></td>
-  </tr>
-  <tr>
-    <td><b>Databases</b></td>
-    <td><img src="https://skillicons.dev/icons?i=mysql,sqlite,firebase&theme=dark" alt="Databases" /></td>
-  </tr>
-  <tr>
-    <td><b>Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=vscode,git,github,figma,xd,photoshop,linux&theme=dark" alt="Tools" /></td>
-  </tr>
-  <tr>
-    <td><b>Learning</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nodejs,mongodb&theme=dark" alt="Learning" /></td>
+    <td width="50%" valign="top">
+      <h4>Divoro Travels Platform</h4>
+      <p>Full-stack travel agency management, automated tour itinerary planner, and dynamic hotel tariff system featuring an integrated Node.js Model Context Protocol (MCP) AI copilot.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-1E293B?style=flat-square&logo=react&logoColor=38BDF8" alt="React" />
+        <img src="https://img.shields.io/badge/Laravel-1E293B?style=flat-square&logo=laravel&logoColor=38BDF8" alt="Laravel" />
+        <img src="https://img.shields.io/badge/Node.js-1E293B?style=flat-square&logo=nodedotjs&logoColor=38BDF8" alt="Node.js" />
+        <img src="https://img.shields.io/badge/MySQL-1E293B?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>LexCeylon AI Legal Assistant</h4>
+      <p>Bilingual (Sinhala & English) AI legal research and Q&A platform powered by Google Gemini API and Firebase Realtime Database. Presented at the 8th Annual International Research Symposium (AIRS 2026).</p>
+      <p>
+        <img src="https://img.shields.io/badge/Android-1E293B?style=flat-square&logo=android&logoColor=38BDF8" alt="Android" />
+        <img src="https://img.shields.io/badge/Gemini_AI-1E293B?style=flat-square&logo=googlegemini&logoColor=38BDF8" alt="Gemini" />
+        <img src="https://img.shields.io/badge/Firebase-1E293B?style=flat-square&logo=firebase&logoColor=38BDF8" alt="Firebase" />
+        <a href="https://github.com/dinidumaleezha/Lex-Ceylon"><img src="https://img.shields.io/badge/Source-0F172A?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
+      </p>
+    </td>
   </tr>
 </table>
 
 ---
 
-## Contact
+### Technical Stack
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/94765849851)
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maleezha1975@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](YOUR_INSTAGRAM_URL)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](YOUR_YOUTUBE_URL)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dinidumaleezha)
-
-</div>
+| Domain | Technologies |
+| :--- | :--- |
+| **Mobile Engineering** | Flutter, Dart, Android SDK (Java, Kotlin), Firebase (Auth, FCM, Realtime DB) |
+| **Backend & APIs** | Laravel, PHP 8+, Python, FastAPI, Node.js, RESTful Architecture, MCP |
+| **Frontend & Web** | React, Vite, Tailwind CSS, JavaScript, HTML5, CSS3 |
+| **Data & Infrastructure** | MySQL, SQLite, Ubuntu Linux VPS, Nginx, Cloudflare R2, Git CI/CD |
 
 ---
 
 <div align="center">
 
-<sub>Open to collaborations and new opportunities</sub>
+<a href="https://github.com/dinidumaleezha"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" /></a>
+<a href="https://wa.me/94765849851"><img src="https://img.shields.io/badge/WhatsApp-0F172A?style=for-the-badge&logo=whatsapp&logoColor=38BDF8" alt="WhatsApp" /></a>
+<a href="mailto:maleezha1975@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
 
-<br/>
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=dinidumaleezha&label=Profile+views&color=1f2a37&style=flat-square" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=dinidumaleezha&label=VIEWS&color=0F172A&style=flat-square" alt="Profile views" />
 
 </div>
