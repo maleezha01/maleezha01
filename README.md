@@ -3,103 +3,159 @@
 
 <div align="center">
 
-<h1>Dinidu Maleesha</h1>
-<p><strong>Full Stack & Mobile Software Engineer</strong></p>
-<p>Lead Software Engineer at <a href="https://cyvexit.com">Cyvexit</a> &nbsp;|&nbsp; Founder at BOOM Studio</p>
-<p>Sri Lanka</p>
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=FULL+STACK+%26+MOBILE+SOFTWARE+ENGINEER;LEAD+ENGINEER+AT+CYVEXIT+%7C+FOUNDER+AT+BOOM+STUDIO;ARCHITECTING+SCALABLE+APPS+%26+AI+ECOSYSTEMS" alt="Header Typing" />
+
+<h1>DINIDU MALEESHA</h1>
 
 <p>
-  <a href="https://dinidu.me"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" /></a>
-  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=flat-square&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
-  <a href="YOUR_PLAY_CONSOLE_DEVELOPER_URL"><img src="https://img.shields.io/badge/Google_Play-0F172A?style=flat-square&logo=googleplay&logoColor=38BDF8" alt="Google Play" /></a>
-  <a href="mailto:maleezha1975@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=flat-square&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
+  <code>Android & iOS</code> &nbsp;·&nbsp; 
+  <code>Flutter & Laravel</code> &nbsp;·&nbsp; 
+  <code>Cloud Infrastructure</code> &nbsp;·&nbsp; 
+  <code>AI Systems</code>
+</p>
+
+<br/>
+
+<p>
+  <a href="https://dinidu.me"><img src="https://img.shields.io/badge/PORTFOLIO-090D16?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" /></a>
+  <a href="https://cyvexit.com"><img src="https://img.shields.io/badge/CYVEXIT-090D16?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Cyvexit" /></a>
+  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LINKEDIN-090D16?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+  <a href="YOUR_PLAY_CONSOLE_DEVELOPER_URL"><img src="https://img.shields.io/badge/GOOGLE_PLAY-090D16?style=for-the-badge&logo=googleplay&logoColor=38BDF8" alt="Google Play" /></a>
+  <a href="mailto:maleezha1975@gmail.com"><img src="https://img.shields.io/badge/CONTACT-090D16?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
 </p>
 
 </div>
 
----
-
-### Overview
-
-Full Stack and Mobile Software Engineer specializing in scalable cross-platform mobile applications, decoupled REST API architectures, and production AI integrations. Focused on clean system design, high-performance backends, and end-to-end product delivery.
-
-- **Current Role:** Director & Lead Software Engineer at **Cyvexit**
-- **Mobile Publishing:** Founder at **BOOM Studio** (1,000,000+ downloads on Google Play)
-- **Education:** BSc (Hons) in Information Technology (Undergraduate) & Higher Diploma in Computing and Software Engineering, ICBT Campus
-- **Core Architecture:** Flutter / Android (Java, Kotlin) + Laravel / FastAPI + MySQL / Cloudflare R2
+<br/>
 
 ---
 
-### Selected Projects
+### `01 // ENGINEERING PROFILE`
+
+<table>
+  <tr>
+    <td width="65%" valign="top">
+      <p>Software Engineer specializing in decoupled mobile and web architectures, high-concurrency REST APIs, and production AI pipelines. Focused on shipping resilient consumer apps and enterprise platforms with clean system design.</p>
+      <ul>
+        <li><strong>Leadership:</strong> Director & Lead Software Engineer at <strong>Cyvexit</strong></li>
+        <li><strong>Publishing:</strong> Founder at <strong>BOOM Studio</strong> (1,000,000+ Google Play installs)</li>
+        <li><strong>Academic:</strong> BSc (Hons) in Information Technology (Undergraduate) & HND in Computing and Software Engineering, ICBT Campus</li>
+      </ul>
+    </td>
+    <td width="35%" valign="top">
+      <p><strong>SYSTEM METRICS</strong></p>
+      <p>
+        <code>1M+</code> Global App Downloads<br/>
+        <code>2022</code> Active Play Developer<br/>
+        <code>2026</code> Apple Developer Program<br/>
+        <code>99.9%</code> Linux VPS & R2 Uptime
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### `02 // PRODUCTION ECOSYSTEMS`
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h4>BOOM Music: Reels & Photos</h4>
-      <p>Cross-platform short-video and music streaming ecosystem for Android and iOS. Powered by a decoupled Laravel API, custom recommendation engine, Cloudflare R2 media delivery, and a dedicated FastAPI/ONNX NSFW moderation service.</p>
+      <p><code>Flagship Social & Streaming Platform</code></p>
+      <p>Cross-platform short-video and audio streaming app for Android and iOS. Engineered with a decoupled Laravel API, custom v2 recommendation feed engine, Cloudflare R2 edge media storage, and a standalone FastAPI/ONNX NSFW moderation service.</p>
       <p>
-        <img src="https://img.shields.io/badge/Flutter-1E293B?style=flat-square&logo=flutter&logoColor=38BDF8" alt="Flutter" />
-        <img src="https://img.shields.io/badge/Laravel-1E293B?style=flat-square&logo=laravel&logoColor=38BDF8" alt="Laravel" />
-        <img src="https://img.shields.io/badge/FastAPI-1E293B?style=flat-square&logo=fastapi&logoColor=38BDF8" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Cloudflare_R2-1E293B?style=flat-square&logo=cloudflare&logoColor=38BDF8" alt="Cloudflare" />
+        <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/Cloudflare_R2-0F172A?style=flat-square&logo=cloudflare&logoColor=38BDF8" />
       </p>
     </td>
     <td width="50%" valign="top">
       <h4>Cap Template & Cap Template Pro</h4>
-      <p>High-traffic video template discovery suite for Android and iOS exceeding 1,000,000+ total installs. Built with native Java and Flutter frontends synchronized via a unified PHP and MySQL backend with automated scraping pipelines.</p>
+      <p><code>1,000,000+ Installs · Video Discovery Suite</code></p>
+      <p>Dual-architecture mobile suite featuring a native Java Android app and a cross-platform Flutter app for Android and iOS. Synchronized via a unified PHP and MySQL backend with automated Python scraping pipelines.</p>
       <p>
-        <img src="https://img.shields.io/badge/Java-1E293B?style=flat-square&logo=openjdk&logoColor=38BDF8" alt="Java" />
-        <img src="https://img.shields.io/badge/Flutter-1E293B?style=flat-square&logo=flutter&logoColor=38BDF8" alt="Flutter" />
-        <img src="https://img.shields.io/badge/PHP-1E293B?style=flat-square&logo=php&logoColor=38BDF8" alt="PHP" />
-        <img src="https://img.shields.io/badge/MySQL-1E293B?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL" />
+        <img src="https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/PHP-0F172A?style=flat-square&logo=php&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" />
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>Divoro Travels Platform</h4>
-      <p>Full-stack travel agency management, automated tour itinerary planner, and dynamic hotel tariff system featuring an integrated Node.js Model Context Protocol (MCP) AI copilot.</p>
+      <p><code>Enterprise Travel & AI Copilot System</code></p>
+      <p>End-to-end travel agency management system, automated tour itinerary builder, and dynamic hotel tariff engine integrated with a custom Node.js Model Context Protocol (MCP) AI assistant.</p>
       <p>
-        <img src="https://img.shields.io/badge/React-1E293B?style=flat-square&logo=react&logoColor=38BDF8" alt="React" />
-        <img src="https://img.shields.io/badge/Laravel-1E293B?style=flat-square&logo=laravel&logoColor=38BDF8" alt="Laravel" />
-        <img src="https://img.shields.io/badge/Node.js-1E293B?style=flat-square&logo=nodedotjs&logoColor=38BDF8" alt="Node.js" />
-        <img src="https://img.shields.io/badge/MySQL-1E293B?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL" />
+        <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>LexCeylon AI Legal Assistant</h4>
-      <p>Bilingual (Sinhala & English) AI legal research and Q&A platform powered by Google Gemini API and Firebase Realtime Database. Presented at the 8th Annual International Research Symposium (AIRS 2026).</p>
+      <h4>Mediagedara POS & Web Platform</h4>
+      <p><code>Cloud Point-of-Sale & Ticketing Suite</code></p>
+      <p>Web-based Point-of-Sale, inventory, and service job-ticketing platform deployed alongside a high-speed content portal, built for real-time retail operations and automated billing workflows.</p>
       <p>
-        <img src="https://img.shields.io/badge/Android-1E293B?style=flat-square&logo=android&logoColor=38BDF8" alt="Android" />
-        <img src="https://img.shields.io/badge/Gemini_AI-1E293B?style=flat-square&logo=googlegemini&logoColor=38BDF8" alt="Gemini" />
-        <img src="https://img.shields.io/badge/Firebase-1E293B?style=flat-square&logo=firebase&logoColor=38BDF8" alt="Firebase" />
-        <a href="https://github.com/dinidumaleezha/Lex-Ceylon"><img src="https://img.shields.io/badge/Source-0F172A?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
+        <img src="https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" />
       </p>
     </td>
   </tr>
 </table>
 
----
+<br/>
 
-### Technical Stack
+### `03 // CORE STACK & INFRASTRUCTURE`
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Mobile Engineering** | Flutter, Dart, Android SDK (Java, Kotlin), Firebase (Auth, FCM, Realtime DB) |
-| **Backend & APIs** | Laravel, PHP 8+, Python, FastAPI, Node.js, RESTful Architecture, MCP |
-| **Frontend & Web** | React, Vite, Tailwind CSS, JavaScript, HTML5, CSS3 |
-| **Data & Infrastructure** | MySQL, SQLite, Ubuntu Linux VPS, Nginx, Cloudflare R2, Git CI/CD |
+<table>
+  <tr>
+    <td width="22%"><strong>Languages</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=java,kotlin,dart,php,python,js,ts,cpp,c&theme=dark" alt="Languages" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Mobile & Frontend</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=flutter,androidstudio,react,vite,tailwind,html,css&theme=dark" alt="Mobile and Frontend" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Backend & Data</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=laravel,fastapi,nodejs,mysql,sqlite,firebase&theme=dark" alt="Backend and Data" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>DevOps & Design</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=linux,nginx,cloudflare,git,github,vscode,figma,ps&theme=dark" alt="DevOps and Design" />
+    </td>
+  </tr>
+</table>
+
+<br/>
 
 ---
 
 <div align="center">
 
-<a href="https://github.com/dinidumaleezha"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" /></a>
-<a href="https://wa.me/94765849851"><img src="https://img.shields.io/badge/WhatsApp-0F172A?style=for-the-badge&logo=whatsapp&logoColor=38BDF8" alt="WhatsApp" /></a>
-<a href="mailto:maleezha1975@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
+<p>
+  <a href="https://github.com/dinidumaleezha"><img src="https://img.shields.io/badge/GITHUB-090D16?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" /></a>
+  <a href="https://wa.me/94765849851"><img src="https://img.shields.io/badge/WHATSAPP-090D16?style=for-the-badge&logo=whatsapp&logoColor=38BDF8" alt="WhatsApp" /></a>
+  <a href="mailto:maleezha1975@gmail.com"><img src="https://img.shields.io/badge/EMAIL-090D16?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
+</p>
 
-<br/><br/>
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=dinidumaleezha&label=VIEWS&color=0F172A&style=flat-square" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=dinidumaleezha&label=PROFILE+VIEWS&color=090D16&style=flat-square" alt="Profile views" />
 
 </div>
