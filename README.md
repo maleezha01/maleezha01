@@ -2,21 +2,20 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Dinidu%20Maleesha&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=Full%20Stack%20Developer&descSize=20&descAlignY=62" alt="Dinidu Maleesha" width="100%" />
+<h1>Dinidu Maleesha</h1>
 
-<a href="https://github.com/dinidumaleezha">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=00FF9C&center=true&vCenter=true&width=640&lines=Android+%C2%B7+Flutter+%C2%B7+Laravel;Native+and+cross-platform+mobile+apps;Scalable+backends+and+AI+integration;Building+Boom+Music" alt="Typing SVG" />
-</a>
+<h3>Full Stack Developer</h3>
 
-<br/>
+<p>Android &nbsp;|&nbsp; Flutter &nbsp;|&nbsp; Laravel &nbsp;|&nbsp; AI Integration</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maleezha1975@gmail.com)
-[![Google Play](https://img.shields.io/badge/Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white)](YOUR_PLAY_CONSOLE_DEVELOPER_URL)
-[![Portfolio](https://img.shields.io/badge/Portfolio-1f2a37?style=for-the-badge&logo=googlechrome&logoColor=white)](YOUR_PORTFOLIO_URL)
+<p>Kurunegala, Sri Lanka</p>
 
-![Profile Views](https://komarev.com/ghpvc/?username=dinidumaleezha&label=Profile+views&color=0e75b6&style=flat-square)
-[![Followers](https://img.shields.io/github/followers/dinidumaleezha?label=Followers&style=flat-square&logo=github&color=1f2a37)](https://github.com/dinidumaleezha?tab=followers)
+<p>
+<a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:maleezha1975@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="YOUR_PLAY_CONSOLE_DEVELOPER_URL"><img src="https://img.shields.io/badge/Google_Play-34A853?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play" /></a>
+<a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-1f2a37?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+</p>
 
 </div>
 
@@ -126,6 +125,16 @@ Converts Sinhala Unicode text to legacy ISI format and back, with fast conversio
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](YOUR_YOUTUBE_URL)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dinidumaleezha)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" alt="" width="100%" />
+</div>
+
+---
+
+<div align="center">
+
+<sub>Open to collaborations and new opportunities</sub>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=dinidumaleezha&label=Profile+views&color=1f2a37&style=flat-square" alt="Profile views" />
 
 </div>
