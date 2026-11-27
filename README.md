@@ -2,9 +2,15 @@
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090D16,100:0F172A&height=140&section=header&text=DINIDU%20MALEESHA&fontSize=42&fontColor=F8FAFC&fontAlignY=42&desc=FULL%20STACK%20%26%20MOBILE%20SOFTWARE%20ENGINEER&descSize=14&descColor=38BDF8&descAlignY=68" width="100%" alt="Dinidu Maleesha Header" />
+<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Coding Animation" />
 
 <br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=4000&pause=1000&color=F8FAFC&center=true&vCenter=true&width=650&height=50&lines=DINIDU+MALEESHA" alt="Dinidu Maleesha" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=30&lines=FULL+STACK+%26+MOBILE+SOFTWARE+ENGINEER;ANDROID+%7C+FLUTTER+%7C+LARAVEL+%7C+AI+SYSTEMS" alt="Role Animation" />
+
+<br/>
 
 <p>
   <a href="https://dinidu.me"><img src="https://img.shields.io/badge/PORTFOLIO-090D16?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" /></a>
@@ -56,10 +62,10 @@
       <p><code>Flagship Social & Streaming Platform</code></p>
       <p>Cross-platform short-video and audio streaming app for Android and iOS. Engineered with a decoupled Laravel API, custom v2 recommendation feed engine, Cloudflare R2 edge media storage, and a standalone FastAPI/ONNX NSFW moderation service.</p>
       <p>
-        <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=38BDF8" />
-        <img src="https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel&logoColor=38BDF8" />
-        <img src="https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=38BDF8" />
-        <img src="https://img.shields.io/badge/Cloudflare_R2-0F172A?style=flat-square&logo=cloudflare&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=38BDF8" alt="Flutter" />
+        <img src="https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel&logoColor=38BDF8" alt="Laravel" />
+        <img src="https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=38BDF8" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Cloudflare_R2-0F172A?style=flat-square&logo=cloudflare&logoColor=38BDF8" alt="Cloudflare R2" />
       </p>
     </td>
     <td width="50%" valign="top">
@@ -67,10 +73,10 @@
       <p><code>1,000,000+ Installs · Video Discovery Suite</code></p>
       <p>Dual-architecture mobile suite featuring a native Java Android app and a cross-platform Flutter app for Android and iOS. Synchronized via a unified PHP and MySQL backend with automated Python scraping pipelines.</p>
       <p>
-        <img src="https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=38BDF8" />
-        <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=38BDF8" />
-        <img src="https://img.shields.io/badge/PHP-0F172A?style=flat-square&logo=php&logoColor=38BDF8" />
-        <img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=38BDF8" alt="Java" />
+        <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=38BDF8" alt="Flutter" />
+        <img src="https://img.shields.io/badge/PHP-0F172A?style=flat-square&logo=php&logoColor=38BDF8" alt="PHP" />
+        <img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL" />
       </p>
     </td>
   </tr>
@@ -80,10 +86,10 @@
       <p><code>Enterprise Travel & AI Copilot System</code></p>
       <p>End-to-end travel agency management system, automated tour itinerary builder, and dynamic hotel tariff engine integrated with a custom Node.js Model Context Protocol (MCP) AI assistant.</p>
       <p>
-        <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=38BDF8" />
-        <img src="https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel&logoColor=38BDF8" />
-        <img src="https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=38BDF8" />
-        <img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=38BDF8" alt="React" />
+        <img src="https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel&logoColor=38BDF8" alt="Laravel" />
+        <img src="https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=38BDF8" alt="Node.js" />
+        <img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL" />
       </p>
     </td>
     <td width="50%" valign="top">
@@ -91,10 +97,10 @@
       <p><code>Cloud Point-of-Sale & Ticketing Suite</code></p>
       <p>Web-based Point-of-Sale, inventory, and service job-ticketing platform deployed alongside a high-speed content portal, built for real-time retail operations and automated billing workflows.</p>
       <p>
-        <img src="https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel&logoColor=38BDF8" />
-        <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=38BDF8" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" />
-        <img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" />
+        <img src="https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel&logoColor=38BDF8" alt="Laravel" />
+        <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=38BDF8" alt="React" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL" />
       </p>
     </td>
   </tr>
