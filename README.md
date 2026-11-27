@@ -26,32 +26,30 @@
 
 ---
 
-### `01 // FOCUS & ARCHITECTURE`
+### `01 // IDENTITY & MILESTONES`
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>Mobile & Cross-Platform</strong><br/>
-      Building native Android (Java/Kotlin) and Flutter applications engineered for smooth 60fps performance, offline caching, and zero-buffering media playback.
+      <strong>Director & Lead Software Engineer · Cyvexit</strong><br/>
+      Leading end-to-end software architecture, custom enterprise platforms, and scalable digital solutions at <a href="https://cyvexit.com">cyvexit.com</a>.
     </td>
     <td width="50%" valign="top">
-      <strong>Backend & Cloud Infrastructure</strong><br/>
-      Designing scalable Laravel and FastAPI microservices, REST APIs, and automated Linux VPS deployments backed by Cloudflare R2 edge storage.
+      <strong>Founder & App Publisher · BOOM Studio</strong><br/>
+      Independent mobile studio scaling consumer apps across Google Play (since 2022) and the Apple App Store, surpassing 1,000,000+ global downloads.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>AI & Automation Pipelines</strong><br/>
-      Integrating real-time AI moderation models (ONNX), Gemini multimodal search, and Model Context Protocol (MCP) copilots into production apps.
+      <strong>Industry & Academic Foundation</strong><br/>
+      Former Software Developer Intern at EPICX Lanka Holdings. BSc (Hons) IT Undergraduate and HND in Computing & Software Engineering graduate at ICBT Campus.
     </td>
     <td width="50%" valign="top">
-      <strong>Product Delivery & Scale</strong><br/>
-      Taking digital products from database schema design to Google Play and Apple App Store production releases serving over 1M+ users.
+      <strong>System Architecture & UI Engineering</strong><br/>
+      Crafting minimalist, high-contrast user interfaces paired with decoupled Laravel/FastAPI backends, Linux VPS pipelines, and edge cloud storage.
     </td>
   </tr>
 </table>
-
-<br/>
 
 ### `02 // PRODUCTION ECOSYSTEMS`
 
