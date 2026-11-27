@@ -1,22 +1,10 @@
-## Hi there 👋
-
-
 <div align="center">
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=FULL+STACK+%26+MOBILE+SOFTWARE+ENGINEER;LEAD+ENGINEER+AT+CYVEXIT+%7C+FOUNDER+AT+BOOM+STUDIO;ARCHITECTING+SCALABLE+APPS+%26+AI+ECOSYSTEMS" alt="Header Typing" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090D16,100:0F172A&height=140&section=header&text=DINIDU%20MALEESHA&fontSize=42&fontColor=F8FAFC&fontAlignY=42&desc=FULL%20STACK%20%26%20MOBILE%20SOFTWARE%20ENGINEER&descSize=14&descColor=38BDF8&descAlignY=68" width="100%" alt="Dinidu Maleesha Header" />
 
-<h1>DINIDU MALEESHA</h1>
-
-<p>
-  <code>Android & iOS</code> &nbsp;·&nbsp; 
-  <code>Flutter & Laravel</code> &nbsp;·&nbsp; 
-  <code>Cloud Infrastructure</code> &nbsp;·&nbsp; 
-  <code>AI Systems</code>
-</p>
-
-<br/>
+<br/><br/>
 
 <p>
   <a href="https://dinidu.me"><img src="https://img.shields.io/badge/PORTFOLIO-090D16?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" /></a>
@@ -32,26 +20,27 @@
 
 ---
 
-### `01 // ENGINEERING PROFILE`
+### `01 // FOCUS & ARCHITECTURE`
 
 <table>
   <tr>
-    <td width="65%" valign="top">
-      <p>Software Engineer specializing in decoupled mobile and web architectures, high-concurrency REST APIs, and production AI pipelines. Focused on shipping resilient consumer apps and enterprise platforms with clean system design.</p>
-      <ul>
-        <li><strong>Leadership:</strong> Director & Lead Software Engineer at <strong>Cyvexit</strong></li>
-        <li><strong>Publishing:</strong> Founder at <strong>BOOM Studio</strong> (1,000,000+ Google Play installs)</li>
-        <li><strong>Academic:</strong> BSc (Hons) in Information Technology (Undergraduate) & HND in Computing and Software Engineering, ICBT Campus</li>
-      </ul>
+    <td width="50%" valign="top">
+      <strong>Mobile & Cross-Platform</strong><br/>
+      Building native Android (Java/Kotlin) and Flutter applications engineered for smooth 60fps performance, offline caching, and zero-buffering media playback.
     </td>
-    <td width="35%" valign="top">
-      <p><strong>SYSTEM METRICS</strong></p>
-      <p>
-        <code>1M+</code> Global App Downloads<br/>
-        <code>2022</code> Active Play Developer<br/>
-        <code>2026</code> Apple Developer Program<br/>
-        <code>99.9%</code> Linux VPS & R2 Uptime
-      </p>
+    <td width="50%" valign="top">
+      <strong>Backend & Cloud Infrastructure</strong><br/>
+      Designing scalable Laravel and FastAPI microservices, REST APIs, and automated Linux VPS deployments backed by Cloudflare R2 edge storage.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>AI & Automation Pipelines</strong><br/>
+      Integrating real-time AI moderation models (ONNX), Gemini multimodal search, and Model Context Protocol (MCP) copilots into production apps.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Product Delivery & Scale</strong><br/>
+      Taking digital products from database schema design to Google Play and Apple App Store production releases serving over 1M+ users.
     </td>
   </tr>
 </table>
