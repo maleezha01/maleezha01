@@ -65,7 +65,6 @@
         <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=38BDF8" alt="Flutter" />
         <img src="https://img.shields.io/badge/Mobile_Architecture-0F172A?style=flat-square&logo=android&logoColor=38BDF8" alt="Mobile Architecture" />
         <img src="https://img.shields.io/badge/AI_Moderation-0F172A?style=flat-square&logo=onnx&logoColor=38BDF8" alt="AI Moderation" />
-        <img src="https://img.shields.io/badge/Edge_CDN-0F172A?style=flat-square&logo=cloudflare&logoColor=38BDF8" alt="Edge CDN" />
       </p>
     </td>
     <td width="50%" valign="top">
@@ -75,7 +74,6 @@
       <p>
         <img src="https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=38BDF8" alt="Java" />
         <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=38BDF8" alt="Flutter" />
-        <img src="https://img.shields.io/badge/Cloud_API-0F172A?style=flat-square&logo=icloud&logoColor=38BDF8" alt="Cloud API" />
         <img src="https://img.shields.io/badge/SQL_Data-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="SQL Data" />
       </p>
     </td>
